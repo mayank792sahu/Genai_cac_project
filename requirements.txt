@@ -1,0 +1,8 @@
+numpy
+pandas
+torch>=2.4
+requests
+scipy
+matplotlib
+streamlit>=1.38
+python-docx
