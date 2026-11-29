@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+
+# private working notes and course material
+docs/ideas.md
+docs/Documentation.md
+docs/Assignment.txt
+docs/Assignement.pdf
+
+# step 1 rerun, added once complete
+results/v2/
+models/v2/
